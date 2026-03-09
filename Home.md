@@ -1,1 +1,7 @@
-Welcome to the mospolitech-prog-project wiki!
+# Project Wiki
+
+## Contents
+
+- [About](About)
+- [Architecture](Architecture)
+- [Development](Development)
