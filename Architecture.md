@@ -2,11 +2,10 @@
 
 ## UseCase диаграмма
 
-<тут будет диаграмма>
+
 
 ---
 
 ## UML диаграмма
 
-<тут будет диаграмма>
-
+![alt](https://img.plantuml.biz/plantuml/dpng/dLH9RiCm3Bm7o1zqpFg1eWYozT132hH97y1OZ6DObXo9RXeK_NibBxBYjkYIGo3DaFHuI7fk23GLcM1Rr2-eLmACMISGQyZwlNulSdUMGIBPMx_7x6_iBeDXl_VUyflBBigh0Ywi2fm-Ud34Cdzko0tajwT4KavwmifG5QL8endBgfFvEd9v8Lne3HSRk2mE1zJV16v99pAsKIkHeAGj0Q7NjYZek049iHC7xQMcTs1IJrDxgUar4Ep1u8Zn-jGK7XkXw07FAoKbHfIeqYhFL1Oy8V0hk5AuJanKfI7l61p8RGqU2nNRLfJ_xAPvuGdBRSPPQTvYGtlSAoNgF8rnOWZriq7zZ_J2fjszsWgcczm6NgaFt0pKnqYE63XxxztJREU6RQqwAZfYb2waELkfOUI4GGd--F2cL-5WRa_2mtpl5QaSPOFx_aH26GpH1jTe1se7Uu4cW87pNziQlkBVUz7Qw7933KNEIsacTKF_kUgLuzwkSicdqrcupGuFbzlHYt1RkkGkt9KkkGwM9PpeQowSbcxM72Mt7wiF)
