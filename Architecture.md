@@ -2,7 +2,7 @@
 
 ## UseCase диаграмма
 
-
+![usecase_diagramm](https://github.com/user-attachments/assets/80f489c8-67aa-4e80-be26-74b675e39557)
 
 ---
 
