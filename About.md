@@ -23,4 +23,4 @@
 | Гришин Сергей | Backend, ServerAPI, git |
 | Ершов Дмитрий | Backend, Database       |
 | Тихонов Егор  | Frontend, ClientAPI     |
-| Шурыгин Лев   |                         |
+| Шурыгин Лев   | Doxigen, Dockerfile, UnitTests |
