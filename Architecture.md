@@ -1,15 +1,9 @@
 # Архитектура проекта
 
 ## UseCase диаграмма
-
-![usecase_diagramm](https://github.com/user-attachments/assets/80f489c8-67aa-4e80-be26-74b675e39557)
+[UseCase диаграмма](https://github.com/kingoil01/mospolitech-prog-project/blob/main/assets/UML_%D0%A2%D0%B8%D0%9C%D0%9F.png?raw=true)
 
 ---
 
-## UML диаграмма
-
-### Диаграмма классов сервера
-![alt](https://img.plantuml.biz/plantuml/dpng/dLH9RiCm3Bm7o1zqpFg1eWYozT132hH97y1OZ6DObXo9RXeK_NibBxBYjkYIGo3DaFHuI7fk23GLcM1Rr2-eLmACMISGQyZwlNulSdUMGIBPMx_7x6_iBeDXl_VUyflBBigh0Ywi2fm-Ud34Cdzko0tajwT4KavwmifG5QL8endBgfFvEd9v8Lne3HSRk2mE1zJV16v99pAsKIkHeAGj0Q7NjYZek049iHC7xQMcTs1IJrDxgUar4Ep1u8Zn-jGK7XkXw07FAoKbHfIeqYhFL1Oy8V0hk5AuJanKfI7l61p8RGqU2nNRLfJ_xAPvuGdBRSPPQTvYGtlSAoNgF8rnOWZriq7zZ_J2fjszsWgcczm6NgaFt0pKnqYE63XxxztJREU6RQqwAZfYb2waELkfOUI4GGd--F2cL-5WRa_2mtpl5QaSPOFx_aH26GpH1jTe1se7Uu4cW87pNziQlkBVUz7Qw7933KNEIsacTKF_kUgLuzwkSicdqrcupGuFbzlHYt1RkkGkt9KkkGwM9PpeQowSbcxM72Mt7wiF)
-
-### Диаграмма классов клиента
-![alt](https://img.plantuml.biz/plantuml/dpng/dPFDJiCm3CVlbVeEENPZVG4EQ6XSaDW1MiGvf5Q9rYObJgaGujrnqgziT0Ze8L4S-s_xrtYBbXlRrXNRLHAKtLKSyKRoql0wZk98k3EhkLJi8uuOVHVkaApYw7E-tx_deka5HhVqdaoP5WUmQuP-7oyoQwGgsOl6qIGfhj76EaMVGsYbGDXSPs3UmBXqtewWYZqWyXAIkj_P9HiKHoS3V79QdKf2COaL4e-CGKC33AsiqLK5ndKrr1hqkcR2xrEEIfV4ngzpMHlMa6IdJR5KQYdHWdb4Ql9tSLFaQmjeSuw7nD9owxo8OqZgMc57kk7rXd5lN99iZ1Q4hKV-4-K0r9sh-KcgGdSpevu3CQA_Nlm7nzz2ZvyYNwZ74NZeWP7g4gwUIjO-rzAU-fnXvfFwoKZJgt04uYYS1tTv-fnSvBSdvXm3d6SyvlwSo9R-CWtl5m00)
+## Диаграмма классов сервера и клиента
+[Диаграмма классов](https://github.com/kingoil01/mospolitech-prog-project/blob/main/assets/class_diagram.png?raw=true)
